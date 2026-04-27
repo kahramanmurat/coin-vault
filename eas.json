@@ -15,7 +15,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_BASE_URL": "https://coin-vault.vercel.app"
+        "EXPO_PUBLIC_API_BASE_URL": "https://coin-vault-umber.vercel.app"
       }
     },
     "preview": {
@@ -28,7 +28,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_BASE_URL": "https://coin-vault.vercel.app"
+        "EXPO_PUBLIC_API_BASE_URL": "https://coin-vault-umber.vercel.app"
       }
     },
     "production": {
@@ -37,7 +37,7 @@
         "resourceClass": "m-medium"
       },
       "env": {
-        "EXPO_PUBLIC_API_BASE_URL": "https://coin-vault.vercel.app"
+        "EXPO_PUBLIC_API_BASE_URL": "https://coin-vault-umber.vercel.app"
       }
     }
   },

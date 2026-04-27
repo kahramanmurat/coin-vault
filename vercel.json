@@ -2,6 +2,5 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "expo export --platform web",
   "outputDirectory": "dist",
-  "installCommand": "npm install",
-  "regions": ["iad1"]
+  "installCommand": "npm install"
 }
